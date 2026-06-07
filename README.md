@@ -6,8 +6,8 @@ AI-powered fake news detector built with React + Groq AI.
 
 ## Screenshots
 
-![Home](screenshots/TS-1.png)
-![Result](screenshots/TS-2.png)
+![Home](TS-1.png)
+![Result](TS-2.png)
 
 ## Tech Stack
 - React + Vite
